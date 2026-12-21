@@ -79,12 +79,12 @@ export function ModelSelectorDemo() {
             }}
             className="p-3"
           />
-          <InputGroupAddon align="block-end">
+          <InputGroupAddon align="block-end" className="flex-wrap justify-end">
             <InputGroupButton
               type="submit"
               size="icon-sm"
               variant="outline"
-              className="rounded-full"
+              className="mr-auto rounded-full"
               disabled={canSend}
               aria-label="Attach"
             >
@@ -96,7 +96,6 @@ export function ModelSelectorDemo() {
                   size="sm"
                   variant="outline"
                   aria-label={`Model: ${currentModel.name}`}
-                  className="ml-auto"
                 >
                   {currentModel.name}
                   <ChevronDownIcon />
